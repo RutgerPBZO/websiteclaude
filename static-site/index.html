@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <!-- Removed base href and made all paths root-absolute -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projectburo Zo! - Projecten in beweging met teams die het verschil maken</title>
+    <meta name="description" content="Projectburo Zo! zet projecten in beweging met teams die zelf het verschil maken. Mensgerichte begeleiding op de werkvloer voor duurzame impact.">
+    <meta name="keywords" content="projectbegeleiding, teamontwikkeling, organisatieverandering, projectmanagement">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://projectburozo.nl/">
+    <meta property="og:title" content="Projectburo Zo! - Projecten in beweging">
+    <meta property="og:description" content="Met mensgerichte begeleiding op de werkvloer zorgen we dat interne teams zélf slagen — duurzaam, praktisch en met blijvende impact.">
+    <meta property="og:image" content="https://projectburozo.nl/assets/img/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://projectburozo.nl/">
+    <meta property="twitter:title" content="Projectburo Zo! - Projecten in beweging">
+    <meta property="twitter:description" content="Met mensgerichte begeleiding op de werkvloer zorgen we dat interne teams zélf slagen — duurzaam, praktisch en met blijvende impact.">
+    <meta property="twitter:image" content="https://projectburozo.nl/assets/img/og-image.jpg">
+
+    <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
+    
+    <!-- Critical CSS with brand colors and updated version to v=7 -->
+    <style>
+        :root {
+            /* Updated brand primary color to match v0 logo yellow */
+            --brand-primary: #F2B705; /* Logo yellow from v0 */
+            --brand-secondary: #8b2635; /* Bordeaux */
+            --text: #222;
+            --bg: #fff;
+            --muted: #f6f6f6;
+            --focus: #111;
+        }
+        *,*::before,*::after{box-sizing:border-box}
+        body{margin:0;color:var(--text);background:var(--bg);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial}
+        a{text-decoration:underline;color:inherit}
+        :focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+        header.site-header{background:var(--brand-primary)}
+        .btn-primary{background:var(--brand-primary);color:#fff}
+        .btn-primary:hover{filter:brightness(0.9)}
+    </style>
+    <!-- Updated version to v=7 -->
+    <link rel="stylesheet" href="/assets/css/style.css?v=7">
+    
+    <!-- Plausible Analytics -->
+    <script defer data-domain="projectburozo.nl" src="https://plausible.io/js/script.js"></script>
+</head>
+<body>
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Ga naar hoofdinhoud</a>
+    
+    <div id="top" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="header site-header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="/">
+                        <img src="/assets/img/logo.svg" alt="Projectburo Zo!" width="200" height="67">
+                    </a>
+                </div>
+
+                <nav class="nav-desktop" role="navigation" aria-label="Hoofdnavigatie">
+                    <ul class="nav-list">
+                        <li><a href="/" class="nav-link active" aria-current="page">Home</a></li>
+                        <li><a href="/wat-doen-wij" class="nav-link">Wat doen wij</a></li>
+                        <li><a href="/wie-zijn-wij" class="nav-link">Wie zijn wij</a></li>
+                        <li><a href="/blog" class="nav-link">Blog</a></li>
+                        <li><a href="/partners" class="nav-link">Partners</a></li>
+                        <li><a href="/contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="hamburger"></span>
+                    <span class="sr-only">Menu openen</span>
+                </button>
+            </div>
+
+            <nav class="nav-mobile" id="mobile-menu" role="navigation" aria-label="Mobiele navigatie">
+                <ul class="nav-list-mobile">
+                    <li><a href="/" class="nav-link-mobile active">Home</a></li>
+                    <li><a href="/wat-doen-wij" class="nav-link-mobile">Wat doen wij</a></li>
+                    <li><a href="/wie-zijn-wij" class="nav-link-mobile">Wie zijn wij</a></li>
+                    <li><a href="/blog" class="nav-link-mobile">Blog</a></li>
+                    <li><a href="/partners" class="nav-link-mobile">Partners</a></li>
+                    <li><a href="/contact" class="nav-link-mobile">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <!-- Hero Section -->
+        <section class="hero" role="banner">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            Projectburo Zo! zet projecten in beweging met teams die zelf het verschil maken.
+                        </h1>
+
+                        <blockquote class="hero-quote">
+                            "Met mensgerichte begeleiding op de werkvloer zorgen we dat interne teams zélf slagen — duurzaam, praktisch en met blijvende impact."
+                        </blockquote>
+
+                        <div class="hero-cta">
+                            <a href="/contact" class="btn btn-primary" aria-label="Ga naar de contactpagina — koffie met Heidi plannen">
+                                Koffie met Heidi?
+                            </a>
+                            <p class="hero-contact">
+                                Of bel direct: <a href="tel:+31642238286" class="phone-link">06 4223 8286</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="hero-image">
+                        <!-- Updated image filename to match Next.js version -->
+                        <img src="/assets/img/team-collaboration-meeting-diverse-professionals-w.jpg" alt="Team van professionals die samenwerken aan een project" class="hero-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Approach Section -->
+        <section id="aanpak" class="approach-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Onze aanpak in jouw project</h2>
+                    <p class="section-subtitle">Vier stappen die zorgen voor projecten met blijvende impact</p>
+                </div>
+
+                <div class="approach-grid">
+                    <div class="approach-item">
+                        <div class="approach-icon">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/>
+                                <path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/>
+                            </svg>
+                        </div>
+                        <h3>We luisteren</h3>
+                        <p>Samen helder krijgen wat er nodig is en waar de kansen liggen.</p>
+                    </div>
+
+                    <div class="approach-item">
+                        <div class="approach-icon">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polygon points="16.24,7.76 14.12,14.12 7.76,16.24 9.88,9.88"/>
+                            </svg>
+                        </div>
+                        <h3>We begeleiden</h3>
+                        <p>On-the-job, met praktische tools en aandacht voor de menselijke kant.</p>
+                    </div>
+
+                    <div class="approach-item">
+                        <div class="approach-icon">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="13,2 3,14 12,14 11,22 21,10 12,10"/>
+                            </svg>
+                        </div>
+                        <h3>We versterken</h3>
+                        <p>Interne projectleiders en teams nemen eigenaarschap en groeien in hun rol.</p>
+                    </div>
+
+                    <div class="approach-item">
+                        <div class="approach-icon">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22,4 12,14.01 9,11.01"/>
+                            </svg>
+                        </div>
+                        <h3>We borgen resultaat</h3>
+                        <p>Met procesgarantie en focus op blijvende impact voor de organisatie.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- USP Section -->
+        <section class="usp-section">
+            <div class="container">
+                <h2 class="section-title">Waarom Projectburo Zo!</h2>
+                <div class="usp-grid">
+                    <div class="usp-item">
+                        <h3>Mensgerichte aanpak</h3>
+                        <p>We bouwen draagvlak en eigenaarschap in je team.</p>
+                    </div>
+                    <div class="usp-item">
+                        <h3>Procesgarantie</h3>
+                        <p>Playbook + monitoring voor grip en bijsturen.</p>
+                    </div>
+                    <div class="usp-item">
+                        <h3>Blijvende impact</h3>
+                        <p>Resultaten verankerd in de organisatie.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="/assets/img/logo.svg" alt="Projectburo Zo!" width="150" height="50">
+                </div>
+                <div class="footer-links">
+                    <a href="/privacy">Privacy</a>
+                    <a href="/cookies">Cookies</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Projectburo Zo! Alle rechten voorbehouden.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#top" class="back-to-top" aria-label="Terug naar boven">↑</a>
+
+    <!-- Updated script version to v=7 -->
+    <script src="/assets/js/main.js?v=7" defer></script>
+</body>
+</html>
